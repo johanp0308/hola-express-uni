@@ -1,0 +1,16 @@
+{
+  "name": "hola-express-uni",
+  "version": "1.0.0",
+  "description": "Api para pruebas de nube con render",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "run": "node"
+  },
+  "author": "johanpachon-y-grupo",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0"
+  }
+}
