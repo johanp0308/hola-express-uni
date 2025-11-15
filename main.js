@@ -2,7 +2,7 @@ const express = require('express')
 const app = express()
 
 const PORT = process.env.PORT || 4000;
-const mensaje = process.env.MENS
+const mensaje = process.env.MENSAJE || "HELLO WORLD."; 
 
 require('dotenv').config();
 
